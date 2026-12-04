@@ -9,7 +9,7 @@ This repository contains solutions for the [Advent of Code 2026](https://advento
 ## Usage
 
 - Run for all day's solutions sequentially:  
-  `node index.js`
+  `pnpm start` or `node index.js` 
 
 - Run a specific day's solution by passing the day number as an argument:  
 `node index.js <day>`  
